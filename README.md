@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game client
 for Techno Champs' Structs guild (`TECHNO`, guild `0-14`, "Techno Champs of the Alpha Wars").
-structs-webapp is a git submodule (`structs-webapp/`, following its `objectives` branch) and
+structs-webapp is a git submodule (`structs-webapp/`, following its `main` branch) and
 its client is built as it is: its own JavaScript, page, styles and art, in
 English, with its webpack configuration as the starting point. What this
 repository adds is the overlay in [`techno/`](techno/README.md), applied while
@@ -31,7 +31,7 @@ npm run dev          # http://localhost:5201
 npm run update:webapp
 ```
 
-This moves the submodule to the latest `objectives` (the branch `.gitmodules`
+This moves the submodule to the latest `main` (the branch `.gitmodules`
 names), installs its dependencies and
 runs the check, which lists what the update touched:
 
