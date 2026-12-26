@@ -57,7 +57,7 @@ class TechnoSitePlugin {
       }, () => {
         // Read fresh, so the dev server picks up page.cjs and patches.cjs edits.
         delete require.cache[require.resolve('./techno/page.cjs')];
-        const {renderPage, renderLeaderboard} = require('./techno/page.cjs');
+        const {renderPage, renderLeaderboard, renderCrawler} = require('./techno/page.cjs');
 
         for (const dir of PUBLIC_DIRS) {
           compilation.contextDependencies.add(dir);
@@ -92,6 +92,8 @@ class TechnoSitePlugin {
         emitPages({pages: {'index.html': html}, ...game});
         // The public Sector Blitz leaderboard, at /sector-blitz and /sector-blitz/<sector>.
         emitPages(renderLeaderboard(bundle('sectorBlitz')));
+        // robots.txt and sitemap.xml, naming this site's host.
+        emitPages(renderCrawler());
       });
     });
   }

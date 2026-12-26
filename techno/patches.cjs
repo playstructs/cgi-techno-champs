@@ -141,7 +141,7 @@ module.exports = {
 
   // Techno Champs in place of SN Corp.
   'templates/game/index.html.twig': [
-    ['{% block title %}Structs{% endblock %}', `{% block title %}${GUILD} | Structs{% endblock %}`],
+    ['{% block title %}Play Structs: Free Open Beta of the 5X Space Strategy Game{% endblock %}', `{% block title %}${GUILD} | Structs{% endblock %}`],
   ],
   'js/tutorial/TutorialCopy.js': [
     ['`SN.CORP certifies that you now meet', `\`${GUILD_CAPS} certifies that you now meet`],
@@ -212,6 +212,7 @@ module.exports = {
     ["'briefing.sn-corporation': 'SN.Corporation',", `'briefing.sn-corporation': '${GUILD}',`],
   ],
   'js/i18n/en/objectives.js': [
+    ['Disclaimer: SN.CORP is not liable', `Disclaimer: ${GUILD_CAPS} is not liable`],
     ['top 99.999% of all SN.CORP employees.', `top 99.999% of all ${GUILD_CAPS} employees.`],
     ["'SN.CORP values your contributions.", `'${GUILD_CAPS} values your contributions.`],
     ['bottom 1% of all SN.CORP employees.', `bottom 1% of all ${GUILD_CAPS} employees.`],
